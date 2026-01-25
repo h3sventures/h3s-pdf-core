@@ -17,7 +17,7 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "h3s_pdf_sdk",
-            url: "https://github.com/h3sventures/h3s-pdf-core/releases/download/v0.1.0/h3s_pdf_sdk.xcframework.zip",
+            url: "https://github.com/h3sventures/h3s-pdf-core/releases/download/v0.2.0/h3s_pdf_sdk.xcframework.zip",
             checksum: "b2b5371948db9fdafdca90acd3b2b0ad2584284ec163192d6b8c0235285f9f6f"
         ),
 
